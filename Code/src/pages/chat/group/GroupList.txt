@@ -1,0 +1,7 @@
+Group 0 : Chat All
+Group 1 : Lost and Found Group
+Group 2 : Consumption Group
+Group 3 : Operation Division Group
+Group 4 : Care and Maintenance Division Group
+Group 5 : Marketing Division Group
+Group 6 : Executive Level Division Group
